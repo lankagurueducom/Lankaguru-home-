@@ -1,0 +1,75 @@
+LANKA GURU HOMEPAGE — INSTALLATION & MANUAL EDITING
+
+UPLOAD THESE FILES TO THE SAME PUBLIC ROOT FOLDER:
+- index.html
+- style.css
+- script.js
+- robots.txt
+- sitemap.xml
+- assets/ (upload the complete folder and its three image files)
+
+DESIGN:
+- Keeps the existing navy, gold, white colour palette and responsive layout.
+- Keeps the header navigation, search bar, WhatsApp and Telegram floating buttons.
+- Adds Lanka Guru name and LG logo in the header.
+- Adds AL Guru and OL Guru large logo buttons, teacher finder, grade buttons,
+  Post Ads, advertisements with More, three countdowns, results, news,
+  Mysterious World and Mysterious Universe.
+
+MANUAL EDITING:
+Open script.js in a text editor.
+
+1. SITE_LINKS:
+   Set postAds, findTeachers and moreAds to your own pages.
+   Update home/about/contact/search/WhatsApp/Telegram if needed.
+
+2. EXAM_PATHS:
+   Edit AL Guru and OL Guru titles, image paths and links.
+
+3. GRADES:
+   Add, remove or rename grade buttons and change each link.
+   Each item has title and link.
+
+4. MANUAL_CONTENT.featuredVideo:
+   Replace electric.mp4 with a direct MP4/WebM video URL or file path.
+   It autoplays muted and loops. A YouTube watch-page URL will not work as a
+   direct video source.
+
+5. MANUAL_CONTENT.advertisements:
+   Each advertisement has title, image and link. Replace all sample content.
+
+6. MANUAL_CONTENT.examCounters:
+   Edit the three exam titles and dates.
+   Date format: YYYY-MM-DDTHH:MM:SS. The browser interprets this in the
+   visitor's local timezone. Set Sri Lanka time when editing from Sri Lanka.
+
+7. MANUAL_CONTENT.results:
+   Edit the three button titles and result links.
+
+8. MANUAL_CONTENT.news:
+   Each news item has title, image, description and link.
+
+9. MANUAL_CONTENT.mysteriousWorld and mysteriousUniverse:
+   Add/remove posts. Each post has title, image and link.
+
+TO ADD OR REMOVE ITEMS:
+Add or delete an object inside the relevant array. Keep commas between objects.
+Use a full https:// image URL or a relative image path to a file you upload.
+
+SAMPLE CONTENT:
+Sample ads, news and mystery posts are included as placeholders. Replace their
+titles, images and links before publishing. The example.com destinations are
+deliberate placeholders, not real Lanka Guru pages.
+
+DEPLOYMENT:
+Upload all files and the assets folder to the same public root directory served
+by your Cloudflare Worker. Preserve the assets folder structure.
+After deployment, check:
+https://www.smartclassroom-lk-com.workers.dev/
+https://www.smartclassroom-lk-com.workers.dev/robots.txt
+https://www.smartclassroom-lk-com.workers.dev/sitemap.xml
+
+IMPORTANT:
+The canonical URL and sitemap still use the existing workers.dev website address.
+If you change the public domain, update the canonical and social metadata in
+index.html and the URL in sitemap.xml.
