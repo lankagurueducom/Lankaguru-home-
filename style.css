@@ -173,3 +173,33 @@ main.wrap,
     border-width: 3px;
   }
 }
+
+
+/* AL Guru page additions — uses the existing Lanka Guru navy and gold theme. */
+.al-main { padding-top: 18px; }
+.al-intro { text-align:center; margin: 28px auto 32px; max-width: 850px; }
+.al-intro h1 { color:var(--navy); font-size:clamp(34px,5vw,48px); margin:0 0 12px; }
+.al-intro > p:last-child { color:#687487; font-size:clamp(15px,2vw,18px); line-height:1.7; margin:0 auto; max-width:760px; }
+.al-stream-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.al-stream-card { display:flex; align-items:center; gap:16px; min-height:104px; padding:18px; background:#fff; border:1px solid #e0e5ed; border-radius:14px; box-shadow:0 6px 18px #101d360b; transition:.18s; }
+.al-stream-card:hover { transform:translateY(-3px); border-color:var(--gold); box-shadow:0 12px 24px #101d3618; }
+.al-stream-number { display:grid; place-items:center; flex:none; width:52px; height:52px; border-radius:12px; background:var(--navy); color:var(--gold); font-weight:800; font-size:19px; }
+.al-stream-copy { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.al-stream-copy strong { color:var(--navy); font-size:clamp(16px,2.3vw,21px); }
+.al-stream-copy small { color:#687487; font-size:13px; line-height:1.4; }
+.al-countdown-grid { grid-template-columns:minmax(0,1fr); max-width:760px; margin:0 auto; }
+.al-countdown-grid .countdown-card { padding:22px; }
+.al-countdown-grid .countdown-card h3 { font-size:clamp(19px,3vw,24px); }
+.al-countdown-grid .countdown-unit { padding:14px 5px; }
+.al-countdown-grid .countdown-unit span { font-size:13px; }
+.al-results-section { max-width:900px; margin-left:auto; margin-right:auto; }
+.al-results-grid { grid-template-columns:minmax(0,1fr); max-width:420px; margin:0 auto; }
+@media(max-width:600px) {
+  .al-stream-grid { grid-template-columns:1fr; gap:12px; }
+  .al-stream-card { min-height:88px; padding:14px; }
+  .al-countdown-grid .countdown-card { padding:16px 10px; }
+}
+
+/* Sinhala language font support */
+html[lang="si"] body { font-family: Arial, "Noto Sans Sinhala", "Iskoola Pota", sans-serif; }
+html[lang="si"] .al-stream-copy strong { line-height: 1.45; }

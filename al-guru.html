@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="AL Guru - Advanced Level learning resources and examination support by Lanka Guru.">
+  <title>AL Guru | Lanka Guru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="header-top">
+      <a class="brand" href="index.html" aria-label="Lanka Guru home">
+        <img class="brand-logo" src="lanka-guru-logo.png" alt="Lanka Guru LG logo">
+        <span class="brand-copy">
+          <span class="brand-name">Lanka <span>Guru</span></span>
+          <span class="tagline">YOUR KNOWLEDGE · YOUR FUTURE</span>
+        </span>
+      </a>
+      <nav class="header-links" aria-label="Main navigation">
+        <a href="index.html" data-en="Home" data-si="මුල් පිටුව">Home</a>
+        <a href="about.html" data-en="About Us" data-si="අපි ගැන">About Us</a>
+        <a href="contact.html" data-en="Contact Us" data-si="අප අමතන්න">Contact Us</a>
+        <button type="button" class="language-toggle" id="languageToggle" aria-label="Switch language">සිංහල</button>
+      </nav>
+    </div>
+    <div class="search-area">
+      <form class="search-box" id="siteSearch">
+        <input id="searchInput" type="search" placeholder="Search A/L learning resources..." data-placeholder-en="Search A/L learning resources..." data-placeholder-si="උසස් පෙළ අධ්‍යයන සම්පත් සොයන්න..." aria-label="Search A/L learning resources...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="wrap al-main">
+  <section class="home-section discovery-action-section" aria-label="Discovery">
+    <a class="large-action-button discovery-action-button" id="discoveryButton" href="#">
+      <span class="action-icon" aria-hidden="true">✦</span>
+      <span><strong data-en="Discovery" data-si="ගවේෂණය">Discovery</strong><small data-en="Explore fascinating stories, ideas and the unknown" data-si="විස්මිත කතා, අදහස් සහ අභිරහස් ලෝකය ගවේෂණය කරන්න">Explore fascinating stories, ideas and the unknown</small></span>
+    </a>
+  </section>
+
+  <section class="al-intro">
+    <p class="eyebrow" data-en="LANKA GURU ADVANCED LEVEL LEARNING HUB" data-si="ලංකා ගුරු උසස් පෙළ අධ්‍යයන මධ්‍යස්ථානය">LANKA GURU ADVANCED LEVEL LEARNING HUB</p>
+    <h1>AL Guru</h1>
+    <p data-en="Your complete Advanced Level learning space. Choose your stream to explore study materials, notes, past papers and learning resources to support your A/L journey." data-si="ඔබගේ උසස් පෙළ අධ්‍යයන කටයුතු සඳහා අවශ්‍ය නිබන්ධන, සටහන්, පසුගිය ප්‍රශ්න පත්‍ර සහ අනෙකුත් ඉගෙනුම් සම්පත් ලබාගැනීමට ඔබගේ විෂය ධාරාව තෝරන්න.">Your complete Advanced Level learning space. Choose your stream to explore study materials, notes, past papers and learning resources to support your A/L journey.</p>
+  </section>
+
+  <section class="home-section" aria-labelledby="streamsHeading">
+    <h2 class="section-heading" id="streamsHeading" data-en="Choose Your A/L Stream" data-si="ඔබගේ උසස් පෙළ විෂය ධාරාව තෝරන්න">Choose Your A/L Stream</h2>
+    <div class="al-stream-grid" id="alStreamGrid"></div>
+  </section>
+
+  <section class="home-section" aria-labelledby="alCountdownHeading">
+    <h2 class="section-heading" id="alCountdownHeading" data-en="A/L Examination Countdown" data-si="උසස් පෙළ විභාගයට ඉතිරි කාලය">A/L Examination Countdown</h2>
+    <div class="countdown-grid al-countdown-grid" id="alCountdown"></div>
+  </section>
+
+  <section class="home-section results-section al-results-section" aria-labelledby="alResultsHeading">
+    <p class="eyebrow results-eyebrow">SRI LANKA EXAMINATION RESULTS</p>
+    <h2 class="section-heading" id="alResultsHeading" data-en="A/L Results" data-si="උසස් පෙළ ප්‍රතිඵල">A/L Results</h2>
+    <p class="section-subtitle" data-en="Visit the official examination results service." data-si="නිල විභාග ප්‍රතිඵල සේවාව වෙත පිවිසෙන්න.">Visit the official examination results service.</p>
+    <div class="results-grid al-results-grid">
+      <a class="result-button" id="alResultsButton" href="https://www.doenets.lk/" target="_blank" rel="noopener noreferrer" data-en="Check A/L Results" data-si="උසස් පෙළ ප්‍රතිඵල පරීක්ෂා කරන්න">Check A/L Results</a>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="teacherPartnersHeading">
+    <div class="section-title-row">
+      <h2 class="section-heading" id="teacherPartnersHeading" data-en="Teachers &amp; Partners" data-si="ගුරුවරුන් සහ හවුල්කරුවන්">Teachers &amp; Partners</h2>
+      <a class="post-ads-button" id="postAdsButton" href="#" data-en="Post Ads" data-si="දැන්වීමක් පළ කරන්න">Post Ads</a>
+    </div>
+    <div class="teacher-grid" id="teacherGrid"></div>
+    <div class="more-row"><a class="more-button" id="moreTeachersButton" href="#" data-en="More" data-si="තවත්">More</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">Lanka <span>Guru</span></div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html" data-en="Home" data-si="මුල් පිටුව">Home</a>
+        <a href="about.html" data-en="About Us" data-si="අපි ගැන">About Us</a>
+        <a href="contact.html" data-en="Contact Us" data-si="අප අමතන්න">Contact Us</a>
+      </nav>
+    </div>
+    <div class="copyright"><span data-en="© 2026 Lanka Guru. All Rights Reserved. Educational content is provided for learning and discovery." data-si="© 2026 ලංකා ගුරු. සියලුම හිමිකම් ඇවිරිණි. අධ්‍යාපනික අන්තර්ගතය ඉගෙනීම සහ ගවේෂණය සඳහාය.">© 2026 Lanka Guru. All Rights Reserved. Educational content is provided for learning and discovery.</span></div>
+  </div>
+</footer>
+
+<div class="floating" aria-label="Social links">
+  <a class="social-btn whatsapp" id="whatsappButton" href="https://whatsapp.com/channel/0029VbA5Xy23QxS7GDKIEe36" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.9 3 3.1 8.7 3.1 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.1 0 12.9-5.8 12.9-12.9S23.1 3 16 3zm0 23.4c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.6 10.6 0 1 1 9 5zm5.8-7.9c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.4 4.8.8.3 1.4.5 1.9.6.8.3 1.5.2 2 .1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+  <a class="social-btn telegram" id="telegramButton" href="https://t.me/smartclassroomlk" target="_blank" rel="noopener" aria-label="Telegram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.2 18.5 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.7 2c.9-.3 1.7.2 1 1.2z"/></svg>
+  </a>
+</div>
+<script src="al-guru.js" defer></script>
+</body>
+</html>
